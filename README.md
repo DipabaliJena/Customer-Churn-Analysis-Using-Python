@@ -8,7 +8,7 @@ Predicts customer churn and identifies key retention drivers using exploratory d
 - **Business Takeaway:** Targeting long-term contract upgrades or onboarding check-ins for early-tenure customers offers high retention ROI.
 
 ## Dataset
-- **Source:** [Telco Customer Churn]
+- **Source:** Telco_Customer_Churn.csv
 - **Size:** ~7,043 rows × 21 features
 - **Target:** `Churn` (`Yes` / `No`)
 -
